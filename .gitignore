@@ -1,0 +1,86 @@
+ide_data/*
+temp/*
+
+# Data directories
+data/*
+models/*
+checkpoints/*
+results/*
+outputs/*
+**/logs/
+
+# Conda
+Conda/
+
+# Images, large files and datasets
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tiff
+*.tif
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.csv
+*.tsv
+*.parquet
+*.arrow
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+Conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.cache
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+
+# Exclusions (keep these dirs)
+!/code/latent_analysis/data/*.pt

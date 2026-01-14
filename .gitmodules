@@ -1,0 +1,6 @@
+[submodule "report"]
+	path = report
+	url = https://git@sharelatex.tum.de/git/6903aa1deb04600cef59dacd
+[submodule "code/SatelliteCloudGenerator"]
+	path = code/SatelliteCloudGenerator
+	url = git@github.com:strath-ai/SatelliteCloudGenerator.git

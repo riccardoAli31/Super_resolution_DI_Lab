@@ -1,0 +1,53 @@
+fournasier: implement comparison with one-shot algos
+Jakob: one-shot performs similarly well in regard to some metrics, has been done and may not have a meaningful result for us  
+
+
+
+
+guys we should have stated the Problem Definition better. specifically that we dont try to find better SR-models, but want to quantify their error
+
+jack you presented really well and calmly. there's no Need to be nervous or fiddle with your hair?
+
+no Need to talk Things small.
+
+NEVER ask to cancel a Meeting with jakob in front of Fournasier!
+
+
+is this the type of Content you expect, or should we prepare something different for next time?
+what About the Detail scope? What About the Duration
+
+
+massimo
+"good plan"
+are there theoretical Bounds? Mathematical Analysis of how the models work
+"we have Ground truths and sr, so we can generae statistics. why not create an empirical Analysis?"
+"figure out distribution of errors per input" mean and std already important, makes sense to him. Maybe it is even possible to get a sort of error Distribution. 
+"get a Distribution that Shows a heatmap on how large the Errors are where"
+"presentation is good, preliminary work, Problem Statement, where we want to go"
+"think of Meeting in Person to get to know each other"
+
+
+jakob
+data driven has the big disadvantage of being data driven
+i didnt get it
+
+
+after discussion:
+
+if we have 
+ID-score as error-prediction confidence
+rework the Experiment proposals until Wednesday to get written feedback from Jakob
+finetuning: re-train the latent space
+retrain the diffusion part 
+
+"train the model in a controlled setup, then introduce a distribution shift and see how it behaves". At this point they did not think of colour changes, blur, cloud augmentation. If we use stefans model, we should definitely continue train it on more than just the subset of data they used.
+other possible distribution shift would be images from other countries. don't directly focus on it but go for it if the data exists. he will ask his colleagues for data. detecting this e.g. in the latent space would be great. but maybe they are only detected as OOD because they are from different sensors. is there multi-country data from the same sensor?
+maybe just use 20 images from outside of us to see if any change exists
+
+what Jakob understood from fournasier: Just because sentinel2 paper did pixel-uncertainty, is it feasible? fournasier does not look at the fancy "we solve a huge problem", but is fine with smaller problems as well
+
+
+do we care about one-shot suggestion of fournasier?
+Jakob: max find some very simple methods (bilinear, edge sharpening...) show where they lie in the error, how sensitive they are on distribution shifts. put this as a side noted. can they be used as proxys? (we have data-driven method for more realistic images, but this is affected by distribution shift. one shot approaches wont have this, they are more constant. if the one-shot approaches are not in distribution of the data driven methods, the data driven one is possibly wrong). - this was him brainstorming, no validated idea yet
+
+maybe add noise to forward operator when finetuning
